@@ -1,0 +1,23 @@
+{
+  "manifest_version": "0.3",
+  "name": "bugpacket-mcp",
+  "display_name": "BugPacket",
+  "version": "0.1.1",
+  "description": "Read browser bug evidence captured in Chrome — screenshot, console/network logs, steps. Local only, no cloud.",
+  "author": { "name": "Ondalume", "url": "https://ondalume.com" },
+  "homepage": "https://ondalume.com/bugpacket/",
+  "license": "MIT",
+  "server": {
+    "type": "node",
+    "entry_point": "src/server.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/src/server.js"]
+    }
+  },
+  "tools": [
+    { "name": "get_latest_evidence", "description": "Latest bug evidence package: issue Markdown, metadata, screenshot" },
+    { "name": "list_evidence", "description": "Summaries of the last 10 evidence packages" },
+    { "name": "get_evidence_bundle_info", "description": "Summary for one evidence package" }
+  ]
+}

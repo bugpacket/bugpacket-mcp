@@ -1,0 +1,45 @@
+{
+  "bin": {
+    "bugpacket-mcp": "src/server.js"
+  },
+  "description": "Local MCP bridge for BugPacket: let a local AI agent read reproducible browser bug evidence (screenshot, console/network logs, steps) captured in a real logged-in Chrome session. Loopback only, no cloud, no telemetry.",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "license": "MIT",
+  "main": "src/server.js",
+  "name": "bugpacket-mcp",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node tests/bridge.test.js"
+  },
+  "version": "0.1.1",
+  "homepage": "https://ondalume.com/bugpacket/",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bug-report",
+    "qa",
+    "chrome-extension",
+    "ai-agent",
+    "evidence",
+    "screenshots",
+    "console-logs",
+    "network-logs",
+    "debugging",
+    "reproducible"
+  ],
+  "author": "Ondalume",
+  "mcpName": "com.ondalume/bugpacket",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bugpacket/bugpacket-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bugpacket/bugpacket-mcp/issues"
+  }
+}
